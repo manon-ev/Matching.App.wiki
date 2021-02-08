@@ -32,5 +32,6 @@ Hieronder heb ik een simpele wireframe gemaakt van hoe het inlog scherm eruit ka
 
 [Wireframe Week 1](https://github.com/manon-ev/Matching.App/blob/main/Afbeeldingen/Wireframe.week1.pdf)
 
-
+# Verbetering
+Na aanleiding van de les ben ik er achter gekomen dat ik beter een andere feature kan kiezen en deze duidelijker moet maken.
 
