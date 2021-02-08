@@ -28,7 +28,8 @@ Ik heb veel gebrainstormd over een concept. Ik wou een concept die paste bij dez
 Als doelgroep zat ik te denken aan jongeren. Er heerst toch wel veel eenzaamheid in deze tijd onder deze doelgroep en het is altijd leuk om nieuwe vrienden te maken voor eventueel later ook.
 
 ## Wire frame
-Hieronder heb ik een simpele wireframe gemaakt van hoe het inlog scherm eruit kan zien.
-https://github.com/manon-ev/Matching.App/blob/main/Afbeeldingen/Wireframe.week1.pdf
-![Wireframe week 1](https://github.com/manon-ev/Matching.App/blob/main/Afbeeldingen/Wireframe.week1.pdf)
+Hieronder heb ik een simpele wireframe gemaakt van hoe het inlog scherm eruit kan zien.<br>
+https://github.com/manon-ev/Matching.App/blob/main/Afbeeldingen/Wireframe.week1.pdf <br>
+
+
 
