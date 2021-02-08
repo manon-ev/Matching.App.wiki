@@ -33,5 +33,5 @@ Hieronder heb ik een simpele wireframe gemaakt van hoe het inlog scherm eruit ka
 [Wireframe Week 1](https://github.com/manon-ev/Matching.App/blob/main/Afbeeldingen/Wireframe.week1.pdf)
 
 ## Verbetering
-Na aanleiding van de les ben ik er achter gekomen dat ik beter een andere feature kan kiezen en deze duidelijker moet maken.
+Na aanleiding van de les ben ik er achter gekomen dat ik beter een andere feature kan kiezen en deze duidelijker moet maken. Hierdoor heb ik gekozen om dan maar te gaan voor mijn Job Story nummer 4: **"Wanneer ik opzoek ben naar een match, wil dat wij iets gemeen hebben, zodat het beter kan klikken tussen ons"**. Ik ga mij focussen op het vinden van een match door middel van die wederzijdse interesse/hobby. Ook bedacht ik mij dat als ik het alleen voor deze corona situatie doe het misschien beperkt blijft, dus ga ik er in dit geval even vanuit dat er niks aan ed hand is. Dit lijkt mij een leuk concept omdat ik zelf bijvoorbeeld gek ben op auto's, maar helaas geen vrouwelijke vrienden heb om deze passie mee te delen. Mijn target audience (doelgroep) blijft wel hetzelfde.
 
