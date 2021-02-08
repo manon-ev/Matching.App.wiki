@@ -29,4 +29,6 @@ Als doelgroep zat ik te denken aan jongeren. Er heerst toch wel veel eenzaamheid
 
 ## Wire frame
 Hieronder heb ik een simpele wireframe gemaakt van hoe het inlog scherm eruit kan zien.
+https://github.com/manon-ev/Matching.App/blob/main/Afbeeldingen/Wireframe.week1.pdf
+![Wireframe week 1](https://github.com/manon-ev/Matching.App/blob/main/Afbeeldingen/Wireframe.week1.pdf)
 
